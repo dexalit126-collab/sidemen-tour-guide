@@ -68,6 +68,14 @@
   <priority>0.8</priority>
 </url>
 
+<url>
+  <loc>https://sidementourguide.com/a-day-in-sidemen.html</loc>
+  <lastmod>2026-12-7</lastmod>
+  <changefreq>monthly</changefreq>
+  <priority>0.8</priority>
+</url>
+
+
   <!-- =============================
        TEMPLATE FOR NEW PAGES
        Copy-paste this block for each new page
