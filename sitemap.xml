@@ -15,7 +15,7 @@
 
   <!-- Tours / Things To Do -->
   <url>
-    <loc>https://sidementourguide.com/things-to-do-in-sidemen</loc>
+    <loc>https://sidementourguide.com/things-to-do-in-sidemen.html</loc>
     <lastmod>2026-02-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -24,7 +24,7 @@
 
   <!-- Transport & Scooter Rental -->
   <url>
-    <loc>https://sidementourguide.com/transport-scooter-rental-sidemen</loc>
+    <loc>https://sidementourguide.com/transport-scooter-rental-sidemen.html</loc>
     <lastmod>2026-02-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -32,7 +32,7 @@
 
   <!-- About -->
   <url>
-    <loc>https://sidementourguide.com/about</loc>
+    <loc>https://sidementourguide.com/about.html</loc>
     <lastmod>2026-02-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -40,7 +40,7 @@
 
   <!-- Contact -->
   <url>
-    <loc>https://sidementourguide.com/contact</loc>
+    <loc>https://sidementourguide.com/contact.html</loc>
     <lastmod>2026-02-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
